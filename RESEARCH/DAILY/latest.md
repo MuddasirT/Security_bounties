@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-11-30
+# Andy Security Intelligence Briefing: 2026-12-01
 
-> Generated at 2026-11-30 12:08 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-01 19:48 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1908**
-- CISA Known Exploited Vulnerabilities: **1808**
+- Public advisories collected: **1910**
+- CISA Known Exploited Vulnerabilities: **1810**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -138,6 +138,10 @@
 
 ### Web Security Agent
 
+- **[CVE-2026-61500](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-30
+  - Products: Rejetto, HTTP File Server (HFS)
+  - Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.
 - **[CVE-2026-120705](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: OSGeo GeoServer XML Injection Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-27
   - Products: OSGeo, GeoServer
@@ -194,10 +198,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-02
   - Products: Kludex, Starlette
   - Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chaned with CVE-2026-42271.
-- **[CVE-2026-21962](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-08-24
-  - Products: Oracle, HTTP Server and Oracle Weblogic Server Proxy Plug-in
-  - Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in contain an improper access control vulnerability that can result in unauthorized creation, deletion or modification access to critical data as well as unauthorized access to critical data or complete access to all Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in accessible data.
 
 ### API Security Agent
 
@@ -327,6 +327,14 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-125160](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: TYPO3 CMS Information Disclosure Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-30
+  - Products: TYPO3, TYPO3 CMS
+  - TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.
+- **[CVE-2026-61500](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-30
+  - Products: Rejetto, HTTP File Server (HFS)
+  - Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.
 - **[CVE-2026-120705](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: OSGeo GeoServer XML Injection Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-27
   - Products: OSGeo, GeoServer
@@ -379,14 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
   - Products: Mitel, MiCollab
   - Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.
-- **[CVE-2026-132224](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Optimizely Web Experimentation External Control of Critical State Data Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-24
-  - Products: Optimizely, Web Experimentation
-  - Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.
-- **[CVE-2026-131914](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-24
-  - Products: Idunno, AntiCsrf
-  - Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.
 
 ## Feed and execution notes
 
