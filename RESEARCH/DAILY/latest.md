@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-03
+# Andy Security Intelligence Briefing: 2026-12-04
 
-> Generated at 2026-12-03 00:57 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-04 03:30 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1910**
-- CISA Known Exploited Vulnerabilities: **1810**
+- Public advisories collected: **1911**
+- CISA Known Exploited Vulnerabilities: **1811**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -327,6 +327,10 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-87887](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Acronis Acronis Backup Incorrect Authorization Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-03
+  - Products: Acronis, Acronis Backup
+  - Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.
 - **[CVE-2026-125160](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: TYPO3 CMS Information Disclosure Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-30
   - Products: TYPO3, TYPO3 CMS
@@ -383,10 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
   - Products: Mitel, MiCollab
   - Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.
-- **[CVE-2026-133323](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab OS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.
 
 ## Feed and execution notes
 
