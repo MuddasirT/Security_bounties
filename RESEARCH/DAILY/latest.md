@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-04
+# Andy Security Intelligence Briefing: 2026-12-05
 
-> Generated at 2026-12-04 03:30 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-05 11:04 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1911**
-- CISA Known Exploited Vulnerabilities: **1811**
+- Public advisories collected: **1914**
+- CISA Known Exploited Vulnerabilities: **1814**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-139934](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Azure API Management Incorrect Authorization Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
+  - Products: Microsoft, Azure API Management (APIM)
+  - Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.
 - **[CVE-2026-133275](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
   - Products: Mitel, MiCollab
@@ -257,13 +261,13 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-24
   - Products: WSO2, Multiple Products
   - WSO2 API Control Plane, API Manager, Traffic Manager & Universal Gateway contain a path traversal vulnerability that could allow for unrestricted file upload and lead to remote code execution.
-- **[CVE-2026-94127](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-22
-  - Products: F5, BIG-IP APM
-  - F5 BIG-IP APM contains a heap-based buffer overflow vulnerability when access policy and an OAuth profile are configured on a virtual server. This vulnerability could allow an unauthenticated attacker to perform remote code execution.
 
 ### Cloud and Infrastructure Agent
 
+- **[CVE-2026-139934](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Azure API Management Incorrect Authorization Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
+  - Products: Microsoft, Azure API Management (APIM)
+  - Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.
 - **[CVE-2026-123158](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-09
   - Products: OpenBSD, OpenSSH
@@ -320,13 +324,21 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-01-26
   - Products: Linux, Kernel
   - Linux Kernel contains an integer overflow vulnerability in the create_elf_tables() function which could allow an unprivileged local user with access to SUID (or otherwise privileged) binary to escalate their privileges on the system.
-- **[CVE-2021-22555](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Linux Kernel Heap Out-of-Bounds Write Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2025-10-06
-  - Products: Linux, Kernel
-  - Linux Kernel contains a heap out-of-bounds write vulnerability that could allow an attacker to gain privileges or cause a DoS (via heap memory corruption) through user name space.
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-139934](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Azure API Management Incorrect Authorization Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
+  - Products: Microsoft, Azure API Management (APIM)
+  - Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.
+- **[CVE-2026-80325](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
+  - Products: Ping Identity, PingIDM
+  - Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.
+- **[CVE-2026-80326](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
+  - Products: Ping Identity, PingIDM
+  - Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.
 - **[CVE-2026-87887](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Acronis Acronis Backup Incorrect Authorization Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-03
   - Products: Acronis, Acronis Backup
@@ -375,18 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
   - Products: Mitel, MiCollab
   - Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.
-- **[CVE-2026-133275](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.
-- **[CVE-2026-133311](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Weak Authentication Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.
-- **[CVE-2026-133303](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab XML Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.
 
 ## Feed and execution notes
 
