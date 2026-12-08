@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-07
+# Andy Security Intelligence Briefing: 2026-12-08
 
-> Generated at 2026-12-07 11:57 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-08 13:36 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1914**
-- CISA Known Exploited Vulnerabilities: **1814**
+- Public advisories collected: **1915**
+- CISA Known Exploited Vulnerabilities: **1815**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -327,6 +327,10 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-145693](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-07
+  - Products: Microsoft, Exchange Server
+  - Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.
 - **[CVE-2026-139934](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Azure API Management Incorrect Authorization Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
   - Products: Microsoft, Azure API Management (APIM)
@@ -383,10 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
   - Products: Danfoss, AK-SM 800A Series
   - Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.
-- **[CVE-2026-133324](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Not Failing Securely Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.
 
 ## Feed and execution notes
 
