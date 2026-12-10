@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-09
+# Andy Security Intelligence Briefing: 2026-12-10
 
-> Generated at 2026-12-09 15:21 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-10 17:10 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1915**
-- CISA Known Exploited Vulnerabilities: **1815**
+- Public advisories collected: **1924**
+- CISA Known Exploited Vulnerabilities: **1824**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -138,6 +138,18 @@
 
 ### Web Security Agent
 
+- **[CVE-2026-147577](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
+  - Products: Fortinet, FortiAnalyzer and FortiManager
+  - Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.
+- **[CVE-2026-142748](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft .NET Framework Code Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
+  - Products: Microsoft, .NET Framework
+  - Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.
+- **[CVE-2026-144435](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
+  - Products: F5, AI Guardrails and Red Team
+  - F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.
 - **[CVE-2026-61500](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-30
   - Products: Rejetto, HTTP File Server (HFS)
@@ -186,18 +198,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-25
   - Products: WordPress, Core
   - WordPress Core contains a remote file inclusion vulnerability which could allow an unauthenticated attacker to make page-template resolution include a chosen readable local `.php` file outside the active theme directories, leading to remote code execution.
-- **[CVE-2026-7273](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-21
-  - Products: Zyxel, GS1900 Series Switches
-  - Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.
-- **[CVE-2026-59822](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: BerriAI LiteLLM Improper Authentication Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-02
-  - Products: BerriAI, LiteLLM
-  - BerriAI LiteLLM contains an improper authentication vulnerability in the MCP Streamable HTTP endpoint that could allow an unauthenticated attacker to establish an authenticated MCP session using an arbitrary Bearer token.
-- **[CVE-2026-48710](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Kludex Starlette HTTP Request/Response Smuggling Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-02
-  - Products: Kludex, Starlette
-  - Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chaned with CVE-2026-42271.
 
 ### API Security Agent
 
@@ -264,6 +264,10 @@
 
 ### Cloud and Infrastructure Agent
 
+- **[CVE-2026-52910](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Linux Kernel BPF Reuseport Race Condition Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
+  - Products: Linux, Kernel
+  - Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.
 - **[CVE-2026-139934](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Azure API Management Incorrect Authorization Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
   - Products: Microsoft, Azure API Management (APIM)
@@ -320,13 +324,45 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-02-03
   - Products: Sangoma, FreePBX
   - Sangoma FreePBX Endpoint Manager contains an OS command injection vulnerability that could allow for a post-authentication command injection by an authenticated known user via the testconnection -> check_ssh_connect() function. An attacker can leverage this vulnerability to potentially obtain remote access to the system as an asterisk user.
-- **[CVE-2018-14634](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Linux Kernel Integer Overflow Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-01-26
-  - Products: Linux, Kernel
-  - Linux Kernel contains an integer overflow vulnerability in the create_elf_tables() function which could allow an unprivileged local user with access to SUID (or otherwise privileged) binary to escalate their privileges on the system.
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-136858](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
+  - Products: JetBrains, TeamCity
+  - JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.
+- **[CVE-2026-147577](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
+  - Products: Fortinet, FortiAnalyzer and FortiManager
+  - Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.
+- **[CVE-2026-0342](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
+  - Products: Palo Alto Networks, PAN-OS
+  - Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.
+- **[CVE-2026-23871](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Meta Platforms WhatsApp Improper Input Validation Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
+  - Products: Meta Platforms, WhatsApp
+  - Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.
+- **[CVE-2026-52910](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Linux Kernel BPF Reuseport Race Condition Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
+  - Products: Linux, Kernel
+  - Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.
+- **[CVE-2026-142748](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft .NET Framework Code Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
+  - Products: Microsoft, .NET Framework
+  - Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.
+- **[CVE-2026-145717](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
+  - Products: F5, BIG-IP APM
+  - F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.
+- **[CVE-2026-144435](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
+  - Products: F5, AI Guardrails and Red Team
+  - F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.
+- **[CVE-2026-131530](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
+  - Products: Cisco, Secure Email Gateway
+  - Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.
 - **[CVE-2026-145693](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-07
   - Products: Microsoft, Exchange Server
@@ -351,42 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-30
   - Products: TYPO3, TYPO3 CMS
   - TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.
-- **[CVE-2026-61500](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-30
-  - Products: Rejetto, HTTP File Server (HFS)
-  - Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.
-- **[CVE-2026-120705](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: OSGeo GeoServer XML Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-27
-  - Products: OSGeo, GeoServer
-  - OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.
-- **[CVE-2026-129243](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: OSGeo GeoServer Incorrect Authorization Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-27
-  - Products: OSGeo, GeoServer
-  - GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.
-- **[CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-27
-  - Products: Drupal, Core
-  - Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.
-- **[CVE-2026-103406](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Hewlett Packard Enterprise (HPE), Juniper Session Smart Conductor and Session Smart Router
-  - Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.
-- **[CVE-2026-133469](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Vates, Xen Orchestra
-  - Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.
-- **[CVE-2025-41450](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Danfoss AK-SM 800A Series Improper Authentication Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Danfoss, AK-SM 800A Series
-  - Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.
-- **[CVE-2023-25914](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Danfoss AK-SM 800A Series Path Traversal Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Danfoss, AK-SM 800A Series
-  - Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.
-- **[CVE-2023-25915](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-25
-  - Products: Danfoss, AK-SM 800A Series
-  - Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.
 
 ## Feed and execution notes
 
