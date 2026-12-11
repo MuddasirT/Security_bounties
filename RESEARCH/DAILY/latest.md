@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-10
+# Andy Security Intelligence Briefing: 2026-12-11
 
-> Generated at 2026-12-10 17:10 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-11 18:35 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1924**
-- CISA Known Exploited Vulnerabilities: **1824**
+- Public advisories collected: **1925**
+- CISA Known Exploited Vulnerabilities: **1825**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-105519](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
+  - Products: Microsoft, Windows
+  - Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.
 - **[CVE-2026-139934](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Azure API Management Incorrect Authorization Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
   - Products: Microsoft, Azure API Management (APIM)
@@ -257,10 +261,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-27
   - Products: Citrix, NetScaler
   - Citrix NetScaler ADC and NetScaler Gateway contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for remote code execution or denial of service
-- **[CVE-2026-5430](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: WSO2 Multiple Products Path Traversal Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-24
-  - Products: WSO2, Multiple Products
-  - WSO2 API Control Plane, API Manager, Traffic Manager & Universal Gateway contain a path traversal vulnerability that could allow for unrestricted file upload and lead to remote code execution.
 
 ### Cloud and Infrastructure Agent
 
@@ -339,6 +339,10 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
   - Products: Palo Alto Networks, PAN-OS
   - Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.
+- **[CVE-2026-105519](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
+  - Products: Microsoft, Windows
+  - Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.
 - **[CVE-2026-23871](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Meta Platforms WhatsApp Improper Input Validation Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
   - Products: Meta Platforms, WhatsApp
@@ -383,10 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-03
   - Products: Acronis, Acronis Backup
   - Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.
-- **[CVE-2026-125160](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: TYPO3 CMS Information Disclosure Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-30
-  - Products: TYPO3, TYPO3 CMS
-  - TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.
 
 ## Feed and execution notes
 
