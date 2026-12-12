@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-11
+# Andy Security Intelligence Briefing: 2026-12-12
 
-> Generated at 2026-12-11 18:35 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-12 17:14 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1925**
-- CISA Known Exploited Vulnerabilities: **1825**
+- Public advisories collected: **1926**
+- CISA Known Exploited Vulnerabilities: **1826**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-140097](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Vite Improper Encoding or Escaping of Output Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-11
+  - Products: Vite, Vite
+  - Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.
 - **[CVE-2026-105519](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
   - Products: Microsoft, Windows
@@ -257,10 +261,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-04
   - Products: Citrix, NetScaler
   - Citrix NetScaler ADC (formerly Citrix ADC) and Citrix NetScaler Gateway (formerly Citrix Gateway) contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for a denial of service.
-- **[CVE-2026-88772](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-27
-  - Products: Citrix, NetScaler
-  - Citrix NetScaler ADC and NetScaler Gateway contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for remote code execution or denial of service
 
 ### Cloud and Infrastructure Agent
 
@@ -327,6 +327,10 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-140097](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Vite Improper Encoding or Escaping of Output Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-11
+  - Products: Vite, Vite
+  - Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.
 - **[CVE-2026-136858](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
   - Products: JetBrains, TeamCity
@@ -383,10 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
   - Products: Ping Identity, PingIDM
   - Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.
-- **[CVE-2026-87887](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Acronis Acronis Backup Incorrect Authorization Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-03
-  - Products: Acronis, Acronis Backup
-  - Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.
 
 ## Feed and execution notes
 
