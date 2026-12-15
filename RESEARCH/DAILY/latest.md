@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-14
+# Andy Security Intelligence Briefing: 2026-12-15
 
-> Generated at 2026-12-14 17:54 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-15 22:01 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1926**
-- CISA Known Exploited Vulnerabilities: **1826**
+- Public advisories collected: **1928**
+- CISA Known Exploited Vulnerabilities: **1828**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -264,6 +264,10 @@
 
 ### Cloud and Infrastructure Agent
 
+- **[CVE-2026-142119](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-15
+  - Products: ONLYOFFICE, Workspace
+  - ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.
 - **[CVE-2026-52910](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Linux Kernel BPF Reuseport Race Condition Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
   - Products: Linux, Kernel
@@ -320,13 +324,17 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-03-26
   - Products: Aquasecurity, Trivy
   - Aquasecurity Trivy contains an embedded malicious code vulnerability that could allow an attacker to gain access to everything in the CI/CD environment, including all tokens, SSH keys, cloud credentials, database passwords, and any sensitive configuration in memory.
-- **[CVE-2025-64328](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Sangoma FreePBX OS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-02-03
-  - Products: Sangoma, FreePBX
-  - Sangoma FreePBX Endpoint Manager contains an OS command injection vulnerability that could allow for a post-authentication command injection by an authenticated known user via the testconnection -> check_ssh_connect() function. An attacker can leverage this vulnerability to potentially obtain remote access to the system as an asterisk user.
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-142119](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-15
+  - Products: ONLYOFFICE, Workspace
+  - ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.
+- **[CVE-2026-123903](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Broadcom VMware vCenter Server Improper Authentication Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-15
+  - Products: Broadcom, VMware vCenter Server
+  - Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.
 - **[CVE-2026-140097](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Vite Improper Encoding or Escaping of Output Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-11
   - Products: Vite, Vite
@@ -379,14 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
   - Products: Microsoft, Azure API Management (APIM)
   - Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.
-- **[CVE-2026-80325](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
-  - Products: Ping Identity, PingIDM
-  - Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.
-- **[CVE-2026-80326](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
-  - Products: Ping Identity, PingIDM
-  - Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.
 
 ## Feed and execution notes
 
