@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-16
+# Andy Security Intelligence Briefing: 2026-12-17
 
-> Generated at 2026-12-16 13:41 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-17 08:45 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1928**
-- CISA Known Exploited Vulnerabilities: **1828**
+- Public advisories collected: **1950**
+- CISA Known Exploited Vulnerabilities: **1850**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -75,6 +75,14 @@
 
 ### iOS Security Agent
 
+- **[CVE-2022-32793](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Out-of-Bounds Write Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Apple, Multiple Products
+  - Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.
+- **[CVE-2022-26771](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Out-of-Bounds Write Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Apple, Multiple Products
+  - Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.
 - **[CVE-2024-27834](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Improper Authentication Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-04
   - Products: Apple, Multiple Products
@@ -127,17 +135,25 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-03-05
   - Products: Apple, Multiple Products
   - Apple tvOS, macOS, Safari, iPadOS and watchOS contain an integer overflow or wraparound vulnerability due to the processing of maliciously crafted web content that may lead to arbitrary code execution.
-- **[CVE-2023-41974](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple iOS and iPadOS Use-After-Free Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-03-05
-  - Products: Apple, iOS and iPadOS
-  - Apple iOS and iPadOS contain a use-after-free vulnerability. An app may be able to execute arbitrary code with kernel privileges.
-- **[CVE-2026-20700](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Buffer Overflow Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-02-12
-  - Products: Apple, Multiple Products
-  - Apple iOS, macOS, tvOS, watchOS, and visionOS contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow an attacker with memory write the capability to execute arbitrary code.
 
 ### Web Security Agent
 
+- **[CVE-2025-29927](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Vercel Next.js Improper Authorization Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Vercel, Next.js
+  - "Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.
+- **[CVE-2024-38474](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Apache, HTTP Server
+  - Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.
+- **[CVE-2023-45648](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apache Tomcat Improper Input Validation Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Apache, Tomcat
+  - Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.
+- **[CVE-2026-145705](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Windows Out-of-bounds Read Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Microsoft, Windows
+  - Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.
 - **[CVE-2026-147577](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
   - Products: Fortinet, FortiAnalyzer and FortiManager
@@ -182,25 +198,21 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-15
   - Products: Atlassian, Multiple Products
   - Multiple Atlassian products (Bitbucket Data Center ,Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center, Crowd Data Center, Crucible and Fisheye) contain a files or directories accessible to external parties vulnerability which could allow an unauthenticated attacker to access specific files within the web application root directory in affected versions.
-- **[CVE-2016-3081](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apache Struts Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-08
-  - Products: Apache, Struts
-  - Apache Struts contains a command injection vulnerability that could allow remote attackers to execute arbitrary code via method:prefix when Dynamic Method Invocation is enabled.
-- **[CVE-2026-104286](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Fortinet FortiMail Path Traversal Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-01
-  - Products: Fortinet, FortiMail
-  - Fortinet FortiMail contains a path traversal and an improper neutralization of NULL byte or NULL character vulnerability that may allow an unauthenticated attacker to write arbitrary files on the underlying system via crafted HTTP or HTTPS requests.
-- **[CVE-2026-76504](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-30
-  - Products: Cisco, Catalyst SD-WAN Manager
-  - Cisco Catalyst SD-WAN Manager contains a hex encoding vulnerability that could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user due to improper handling of URI encoding in an HTTP request.
-- **[CVE-2026-87902](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: WordPress Core Remote File Inclusion Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-09-25
-  - Products: WordPress, Core
-  - WordPress Core contains a remote file inclusion vulnerability which could allow an unauthenticated attacker to make page-template resolution include a chosen readable local `.php` file outside the active theme directories, leading to remote code execution.
 
 ### API Security Agent
 
+- **[CVE-2026-41225](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: F5, BIG-IP
+  - F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.
+- **[CVE-2024-38474](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Apache, HTTP Server
+  - Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.
+- **[CVE-2024-37152](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Argo Project Argo CD Improper Authentication Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Argo Project, Argo CD
+  - Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.
 - **[CVE-2026-140097](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Vite Improper Encoding or Escaping of Output Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-11
   - Products: Vite, Vite
@@ -249,18 +261,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-14
   - Products: Ahsay, AhsayCBS
   - Ahsay AhsayCBS contains an improper authentication vulnerability that could allow a remote attacker to bypass authentication via manipulation of the random parameter in the API component’s checkSysPwd function. This vulnerability can be chained with CVE-2026-105134.
-- **[CVE-2023-22894](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Strapi Cleartext Storage of Sensitive Information Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-08
-  - Products: Strapi, Strapi
-  - Strapi contains a cleartext storage of sensitive information vulnerability that could allow attackers with access to the admin panel to discover sensitive user details via the query filter. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version. This vulnerability can be chained with CVE-2023-22621 to achieve remote code execution.
-- **[CVE-2021-3199](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ONLYOFFICE Docs Server Path Traversal Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-08
-  - Products: ONLYOFFICE, Docs
-  - ONLYOFFICE Docs contains a path traversal vulnerability that can occur when JWT is used, via a /.. sequence in an image upload parameter and could allow for remote code execution.
-- **[CVE-2026-88779](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-04
-  - Products: Citrix, NetScaler
-  - Citrix NetScaler ADC (formerly Citrix ADC) and Citrix NetScaler Gateway (formerly Citrix Gateway) contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for a denial of service.
 
 ### Cloud and Infrastructure Agent
 
@@ -327,66 +327,66 @@
 
 ### General Vulnerability Agent
 
-- **[CVE-2026-142119](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-15
-  - Products: ONLYOFFICE, Workspace
-  - ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.
-- **[CVE-2026-123903](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Broadcom VMware vCenter Server Improper Authentication Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-15
-  - Products: Broadcom, VMware vCenter Server
-  - Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.
-- **[CVE-2026-140097](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Vite Improper Encoding or Escaping of Output Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-11
-  - Products: Vite, Vite
-  - Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.
-- **[CVE-2026-136858](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
-  - Products: JetBrains, TeamCity
-  - JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.
-- **[CVE-2026-147577](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
-  - Products: Fortinet, FortiAnalyzer and FortiManager
-  - Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.
-- **[CVE-2026-0342](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
-  - Products: Palo Alto Networks, PAN-OS
-  - Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.
-- **[CVE-2026-105519](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-10
-  - Products: Microsoft, Windows
-  - Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.
-- **[CVE-2026-23871](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Meta Platforms WhatsApp Improper Input Validation Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
-  - Products: Meta Platforms, WhatsApp
-  - Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.
-- **[CVE-2026-52910](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Linux Kernel BPF Reuseport Race Condition Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
-  - Products: Linux, Kernel
-  - Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.
-- **[CVE-2026-142748](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft .NET Framework Code Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
-  - Products: Microsoft, .NET Framework
-  - Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.
-- **[CVE-2026-145717](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
-  - Products: F5, BIG-IP APM
-  - F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.
-- **[CVE-2026-144435](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
-  - Products: F5, AI Guardrails and Red Team
-  - F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.
-- **[CVE-2026-131530](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-09
-  - Products: Cisco, Secure Email Gateway
-  - Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.
-- **[CVE-2026-145693](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-07
-  - Products: Microsoft, Exchange Server
-  - Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.
-- **[CVE-2026-139934](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Microsoft Azure API Management Incorrect Authorization Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-04
-  - Products: Microsoft, Azure API Management (APIM)
-  - Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.
+- **[CVE-2022-32793](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Out-of-Bounds Write Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Apple, Multiple Products
+  - Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.
+- **[CVE-2022-26771](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Out-of-Bounds Write Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Apple, Multiple Products
+  - Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.
+- **[CVE-2024-3157](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Google Chromium Out-of-Bounds Write Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Google, Chromium
+  - Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.
+- **[CVE-2026-120017](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: SAP, NetWeaver AS ABAP and ABAP Platform
+  - SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.
+- **[CVE-2025-29927](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Vercel Next.js Improper Authorization Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Vercel, Next.js
+  - "Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.
+- **[CVE-2026-86934](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Claris, FileMaker Server
+  - Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.
+- **[CVE-2026-58072](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Veeam Service Provider Console Path Traversal Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Veeam, Service Provider Console
+  - Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.
+- **[CVE-2026-58073](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Veeam, Service Provider Console
+  - Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.
+- **[CVE-2026-41225](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: F5, BIG-IP
+  - F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.
+- **[CVE-2025-54249](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Adobe Experience Manager Server-Side Request Forgery Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Adobe, Experience Manager
+  - Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access
+- **[CVE-2025-4576](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Liferay Portal and DXP Cross-Site Scripting Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Liferay, Portal and DXP
+  - Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.
+- **[CVE-2025-4123](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Grafana Cross-Site Scripting and Open Redirect Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Grafana, Grafana
+  - Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.
+- **[CVE-2025-4388](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Liferay Portal and DXP Cross-Site Scripting Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Liferay, Portal and DXP
+  - Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.
+- **[CVE-2025-46337](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ADOdb SQL Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: ADOdb, ADOdb
+  - ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.
+- **[CVE-2024-38474](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
+  - Products: Apache, HTTP Server
+  - Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.
 
 ## Feed and execution notes
 
