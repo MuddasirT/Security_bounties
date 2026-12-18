@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-17
+# Andy Security Intelligence Briefing: 2026-12-18
 
-> Generated at 2026-12-17 08:45 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-18 08:40 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1950**
-- CISA Known Exploited Vulnerabilities: **1850**
+- Public advisories collected: **1953**
+- CISA Known Exploited Vulnerabilities: **1853**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-154269](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Drupal Core Missing Authorization Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
+  - Products: Drupal, Core
+  - Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.
 - **[CVE-2026-41225](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
   - Products: F5, BIG-IP
@@ -257,10 +261,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-14
   - Products: Ahsay, AhsayCBS
   - Ahsay AhsayCBS contains a command injection vulnerability that could allow a remote attacker to execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s /rps/api/json/UpdateReceivers.do endpoint. This vulnerability can be chained with CVE-2026-105133.
-- **[CVE-2026-105133](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Ahsay AhsayCBS Improper Authentication Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-14
-  - Products: Ahsay, AhsayCBS
-  - Ahsay AhsayCBS contains an improper authentication vulnerability that could allow a remote attacker to bypass authentication via manipulation of the random parameter in the API component’s checkSysPwd function. This vulnerability can be chained with CVE-2026-105134.
 
 ### Cloud and Infrastructure Agent
 
@@ -327,6 +327,18 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-151754](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Barracuda Email Security Gateway OS Command Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
+  - Products: Barracuda Networks, Email Security Gateway (ESG)
+  - Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.
+- **[CVE-2026-154269](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Drupal Core Missing Authorization Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
+  - Products: Drupal, Core
+  - Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.
+- **[CVE-2026-133146](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
+  - Products: Ping Identity, PingAM
+  - Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.
 - **[CVE-2022-32793](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Out-of-Bounds Write Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
   - Products: Apple, Multiple Products
@@ -375,18 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
   - Products: Grafana, Grafana
   - Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.
-- **[CVE-2025-4388](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Liferay Portal and DXP Cross-Site Scripting Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Liferay, Portal and DXP
-  - Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.
-- **[CVE-2025-46337](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ADOdb SQL Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: ADOdb, ADOdb
-  - ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.
-- **[CVE-2024-38474](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Apache, HTTP Server
-  - Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.
 
 ## Feed and execution notes
 
