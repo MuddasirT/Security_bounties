@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-18
+# Andy Security Intelligence Briefing: 2026-12-19
 
-> Generated at 2026-12-18 08:40 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-19 08:25 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1953**
-- CISA Known Exploited Vulnerabilities: **1853**
+- Public advisories collected: **1961**
+- CISA Known Exploited Vulnerabilities: **1861**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-146868](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Mitel, MiCollab and MiVoice
+  - Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modificati
 - **[CVE-2026-154269](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Drupal Core Missing Authorization Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
   - Products: Drupal, Core
@@ -257,10 +261,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-27
   - Products: Adobe, Commerce and Magento
   - Adobe Commerce and Magento contain an unrestricted upload of file with dangerous type vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the victim's account or session.
-- **[CVE-2026-105134](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Ahsay AhsayCBS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-14
-  - Products: Ahsay, AhsayCBS
-  - Ahsay AhsayCBS contains a command injection vulnerability that could allow a remote attacker to execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s /rps/api/json/UpdateReceivers.do endpoint. This vulnerability can be chained with CVE-2026-105133.
 
 ### Cloud and Infrastructure Agent
 
@@ -327,6 +327,46 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-152070](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Acronis Backup Improper Authorization Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Acronis, Acronis Backup
+  - Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.
+- **[CVE-2026-152079](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Acronis Backup OS Command Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Acronis, Acronis Backup
+  - Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.
+- **[CVE-2026-146888](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab OS Command Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Mitel, MiCollab
+  - Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.
+- **[CVE-2026-146879](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Use of Hard-coded Credentials Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Mitel, MiCollab
+  - Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.
+- **[CVE-2026-146868](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Mitel, MiCollab and MiVoice
+  - Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modificati
+- **[CVE-2026-146859](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab OS Command Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Mitel, MiCollab
+  - Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.
+- **[CVE-2026-146857](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab SQL Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Mitel, MiCollab
+  - Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.
+- **[CVE-2026-155117](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Untrusted Search Path Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Mitel, MiCollab
+  - Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.
+- **[CVE-2026-155111](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Mitel, MiCollab
+  - Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and di
+- **[CVE-2026-155112](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab OS Command Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
+  - Products: Mitel, MiCollab
+  - Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.
 - **[CVE-2026-151754](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Barracuda Email Security Gateway OS Command Injection Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
   - Products: Barracuda Networks, Email Security Gateway (ESG)
@@ -347,46 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
   - Products: Apple, Multiple Products
   - Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.
-- **[CVE-2024-3157](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Google Chromium Out-of-Bounds Write Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Google, Chromium
-  - Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.
-- **[CVE-2026-120017](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: SAP, NetWeaver AS ABAP and ABAP Platform
-  - SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.
-- **[CVE-2025-29927](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Vercel Next.js Improper Authorization Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Vercel, Next.js
-  - "Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.
-- **[CVE-2026-86934](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Claris, FileMaker Server
-  - Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.
-- **[CVE-2026-58072](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Veeam Service Provider Console Path Traversal Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Veeam, Service Provider Console
-  - Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.
-- **[CVE-2026-58073](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Veeam, Service Provider Console
-  - Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.
-- **[CVE-2026-41225](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: F5, BIG-IP
-  - F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.
-- **[CVE-2025-54249](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Adobe Experience Manager Server-Side Request Forgery Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Adobe, Experience Manager
-  - Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access
-- **[CVE-2025-4576](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Liferay Portal and DXP Cross-Site Scripting Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Liferay, Portal and DXP
-  - Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.
-- **[CVE-2025-4123](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Grafana Cross-Site Scripting and Open Redirect Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Grafana, Grafana
-  - Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.
 
 ## Feed and execution notes
 
