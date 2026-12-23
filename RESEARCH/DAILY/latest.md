@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-22
+# Andy Security Intelligence Briefing: 2026-12-23
 
-> Generated at 2026-12-22 09:25 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-23 09:00 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1961**
-- CISA Known Exploited Vulnerabilities: **1861**
+- Public advisories collected: **1963**
+- CISA Known Exploited Vulnerabilities: **1863**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -75,6 +75,10 @@
 
 ### iOS Security Agent
 
+- **[CVE-2026-145459](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple iOS and iPadOS SQL Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-22
+  - Products: Apple, iOS and iPadOS
+  - Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.
 - **[CVE-2022-32793](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Out-of-Bounds Write Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
   - Products: Apple, Multiple Products
@@ -131,10 +135,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-03-05
   - Products: Apple, Multiple Products
   - Apple macOS, iOS, iPadOS, and Safari 16.6 contain a use-after-free vulnerability due to the processing of maliciously crafted web content that may lead to memory corruption.
-- **[CVE-2021-30952](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Integer Overflow or Wraparound Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-03-05
-  - Products: Apple, Multiple Products
-  - Apple tvOS, macOS, Safari, iPadOS and watchOS contain an integer overflow or wraparound vulnerability due to the processing of maliciously crafted web content that may lead to arbitrary code execution.
 
 ### Web Security Agent
 
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-138442](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ServiceNow AI Platform Unsafe Reflection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-22
+  - Products: ServiceNow, ServiceNow AI Platform
+  - ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.
 - **[CVE-2026-146868](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
   - Products: Mitel, MiCollab and MiVoice
@@ -257,10 +261,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-09
   - Products: GPUStack, GPUStack
   - GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.
-- **[CVE-2026-48356](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-10-27
-  - Products: Adobe, Commerce and Magento
-  - Adobe Commerce and Magento contain an unrestricted upload of file with dangerous type vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the victim's account or session.
 
 ### Cloud and Infrastructure Agent
 
@@ -327,10 +327,18 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-138442](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ServiceNow AI Platform Unsafe Reflection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-22
+  - Products: ServiceNow, ServiceNow AI Platform
+  - ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.
+- **[CVE-2026-145459](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple iOS and iPadOS SQL Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-22
+  - Products: Apple, iOS and iPadOS
+  - Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.
 - **[CVE-2026-152070](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Acronis Backup Improper Authorization Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
   - Products: Acronis, Acronis Backup
-  - Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.
+  - Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.
 - **[CVE-2026-152079](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Acronis Backup OS Command Injection Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
   - Products: Acronis, Acronis Backup
@@ -379,14 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
   - Products: Ping Identity, PingAM
   - Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.
-- **[CVE-2022-32793](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Out-of-Bounds Write Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Apple, Multiple Products
-  - Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.
-- **[CVE-2022-26771](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple Multiple Products Out-of-Bounds Write Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-16
-  - Products: Apple, Multiple Products
-  - Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.
 
 ## Feed and execution notes
 
