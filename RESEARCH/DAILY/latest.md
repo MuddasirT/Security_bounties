@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-23
+# Andy Security Intelligence Briefing: 2026-12-24
 
-> Generated at 2026-12-23 09:00 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-24 09:12 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1963**
-- CISA Known Exploited Vulnerabilities: **1863**
+- Public advisories collected: **1967**
+- CISA Known Exploited Vulnerabilities: **1867**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-144980](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Six Apart Movable Type Observable Discrepancy Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
+  - Products: Six Apart, Movable Type
+  - Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.
 - **[CVE-2026-138442](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ServiceNow AI Platform Unsafe Reflection Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-22
   - Products: ServiceNow, ServiceNow AI Platform
@@ -257,10 +261,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-10
   - Products: Barracuda Networks, Barracuda Email Security Gateway (ESG)
   - Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.
-- **[CVE-2026-102895](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: GPUStack Improper Authentication Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-09
-  - Products: GPUStack, GPUStack
-  - GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.
 
 ### Cloud and Infrastructure Agent
 
@@ -327,6 +327,22 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-156442](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
+  - Products: Quantum, CatDV
+  - Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.
+- **[CVE-2026-156441](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
+  - Products: Quantum, CatDV
+  - Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.
+- **[CVE-2026-125615](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Six Apart Movable Type OS Command Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
+  - Products: Six Apart, Movable Type
+  - Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.
+- **[CVE-2026-144980](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Six Apart Movable Type Observable Discrepancy Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
+  - Products: Six Apart, Movable Type
+  - Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.
 - **[CVE-2026-138442](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ServiceNow AI Platform Unsafe Reflection Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-22
   - Products: ServiceNow, ServiceNow AI Platform
@@ -371,22 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
   - Products: Mitel, MiCollab
   - Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and di
-- **[CVE-2026-155112](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab OS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.
-- **[CVE-2026-151754](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Barracuda Email Security Gateway OS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
-  - Products: Barracuda Networks, Email Security Gateway (ESG)
-  - Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.
-- **[CVE-2026-154269](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Drupal Core Missing Authorization Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
-  - Products: Drupal, Core
-  - Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.
-- **[CVE-2026-133146](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-17
-  - Products: Ping Identity, PingAM
-  - Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.
 
 ## Feed and execution notes
 
