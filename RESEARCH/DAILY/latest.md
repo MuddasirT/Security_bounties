@@ -1,6 +1,6 @@
-# Andy Security Intelligence Briefing: 2026-12-24
+# Andy Security Intelligence Briefing: 2026-12-25
 
-> Generated at 2026-12-24 09:12 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-25 09:23 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
