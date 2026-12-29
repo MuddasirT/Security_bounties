@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-28
+# Andy Security Intelligence Briefing: 2026-12-29
 
-> Generated at 2026-12-28 10:13 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-29 09:55 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1967**
-- CISA Known Exploited Vulnerabilities: **1867**
+- Public advisories collected: **1970**
+- CISA Known Exploited Vulnerabilities: **1870**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-152654](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
+  - Products: SonicWall, SMA1000 Appliances
+  - SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.
 - **[CVE-2026-144980](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Six Apart Movable Type Observable Discrepancy Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
   - Products: Six Apart, Movable Type
@@ -257,13 +261,13 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-10
   - Products: Cisco, BroadWorks
   - Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.
-- **[CVE-2026-116606](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-10
-  - Products: Barracuda Networks, Barracuda Email Security Gateway (ESG)
-  - Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.
 
 ### Cloud and Infrastructure Agent
 
+- **[CVE-2026-152654](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
+  - Products: SonicWall, SMA1000 Appliances
+  - SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.
 - **[CVE-2026-142119](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-15
   - Products: ONLYOFFICE, Workspace
@@ -320,13 +324,21 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-05-01
   - Products: Linux, Kernel
   - Linux Kernel contains an incorrect resource transfer between spheres vulnerability that could allow for privilege escalation.
-- **[CVE-2026-33634](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Aquasecurity Trivy Embedded Malicious Code Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-03-26
-  - Products: Aquasecurity, Trivy
-  - Aquasecurity Trivy contains an embedded malicious code vulnerability that could allow an attacker to gain access to everything in the CI/CD environment, including all tokens, SSH keys, cloud credentials, database passwords, and any sensitive configuration in memory.
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-152654](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
+  - Products: SonicWall, SMA1000 Appliances
+  - SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.
+- **[CVE-2026-139968](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Six Apart Movable Type Code Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
+  - Products: Six Apart, Movable Type
+  - Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.
+- **[CVE-2026-155261](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
+  - Products: Rocket Software, Rocket Terminal Emulator
+  - Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.
 - **[CVE-2026-156442](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
   - Products: Quantum, CatDV
@@ -375,18 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
   - Products: Mitel, MiCollab
   - Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.
-- **[CVE-2026-146857](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab SQL Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.
-- **[CVE-2026-155117](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Untrusted Search Path Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.
-- **[CVE-2026-155111](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and di
 
 ## Feed and execution notes
 
