@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-29
+# Andy Security Intelligence Briefing: 2026-12-30
 
-> Generated at 2026-12-29 09:55 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-30 09:45 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1970**
-- CISA Known Exploited Vulnerabilities: **1870**
+- Public advisories collected: **1974**
+- CISA Known Exploited Vulnerabilities: **1874**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -327,6 +327,22 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-161211](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Validator Nu.Validator Improper Control of Generation of Code Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-29
+  - Products: Validator, Nu.Validator
+  - Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.
+- **[CVE-2026-52728](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-29
+  - Products: pluginsGLPI, GenericObject
+  - pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.
+- **[CVE-2020-15175](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-29
+  - Products: GLPI Project / Teclib, GLPI
+  - Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.
+- **[CVE-2026-149358](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: CAREL boss Supervisors Use of Weak Credentials Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-29
+  - Products: CAREL, boss Supervisors
+  - CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.
 - **[CVE-2026-152654](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
   - Products: SonicWall, SMA1000 Appliances
@@ -371,22 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
   - Products: Acronis, Acronis Backup
   - Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.
-- **[CVE-2026-146888](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab OS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.
-- **[CVE-2026-146879](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab Use of Hard-coded Credentials Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.
-- **[CVE-2026-146868](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Mitel, MiCollab and MiVoice
-  - Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modificati
-- **[CVE-2026-146859](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Mitel MiCollab OS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Mitel, MiCollab
-  - Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.
 
 ## Feed and execution notes
 
