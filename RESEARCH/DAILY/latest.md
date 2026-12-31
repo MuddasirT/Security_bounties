@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-30
+# Andy Security Intelligence Briefing: 2026-12-31
 
-> Generated at 2026-12-30 09:45 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2026-12-31 09:46 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1974**
-- CISA Known Exploited Vulnerabilities: **1874**
+- Public advisories collected: **1982**
+- CISA Known Exploited Vulnerabilities: **1882**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-160616](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
+  - Products: PaperCut, PaperCut NG/MF
+  - PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.
 - **[CVE-2026-152654](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
   - Products: SonicWall, SMA1000 Appliances
@@ -257,10 +261,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-18
   - Products: Synology, DiskStation Manager (DSM)
   - Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.
-- **[CVE-2026-20320](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-10
-  - Products: Cisco, BroadWorks
-  - Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.
 
 ### Cloud and Infrastructure Agent
 
@@ -327,6 +327,38 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-107105](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
+  - Products: Trellix, Trellix HX Console
+  - Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.
+- **[CVE-2026-149566](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Broadcom VMware vCenter OS Command Injection Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
+  - Products: Broadcom, VMware vCenter
+  - Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.
+- **[CVE-2026-13403](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Trellix HX Console Server-Side Request Forgery Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
+  - Products: Trellix, Trellix HX Console
+  - Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.
+- **[CVE-2026-107101](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Trellix HX Console Authentication Bypass by Spoofing Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
+  - Products: Trellix, Trellix HX Console
+  - Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.
+- **[CVE-2026-94182](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: PaperCut NG/MF Weak Authentication Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
+  - Products: PaperCut, PaperCut NG/MF
+  - PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.
+- **[CVE-2026-160616](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
+  - Products: PaperCut, PaperCut NG/MF
+  - PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.
+- **[CVE-2026-160618](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: PaperCut MF External Control of File Name or Path Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
+  - Products: PaperCut, NG/MF
+  - PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.
+- **[CVE-2026-160619](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: PaperCut MF Deserialization of Untrusted Data Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
+  - Products: PaperCut, MF
+  - PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.
 - **[CVE-2026-161211](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Validator Nu.Validator Improper Control of Generation of Code Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-29
   - Products: Validator, Nu.Validator
@@ -355,38 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
   - Products: Rocket Software, Rocket Terminal Emulator
   - Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.
-- **[CVE-2026-156442](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
-  - Products: Quantum, CatDV
-  - Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.
-- **[CVE-2026-156441](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
-  - Products: Quantum, CatDV
-  - Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.
-- **[CVE-2026-125615](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Six Apart Movable Type OS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
-  - Products: Six Apart, Movable Type
-  - Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.
-- **[CVE-2026-144980](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Six Apart Movable Type Observable Discrepancy Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-23
-  - Products: Six Apart, Movable Type
-  - Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.
-- **[CVE-2026-138442](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: ServiceNow AI Platform Unsafe Reflection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-22
-  - Products: ServiceNow, ServiceNow AI Platform
-  - ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.
-- **[CVE-2026-145459](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Apple iOS and iPadOS SQL Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-22
-  - Products: Apple, iOS and iPadOS
-  - Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.
-- **[CVE-2026-152070](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Acronis Backup Improper Authorization Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Acronis, Acronis Backup
-  - Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.
-- **[CVE-2026-152079](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Acronis Backup OS Command Injection Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-18
-  - Products: Acronis, Acronis Backup
-  - Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.
 
 ## Feed and execution notes
 
