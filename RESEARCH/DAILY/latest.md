@@ -1,11 +1,11 @@
-# Andy Security Intelligence Briefing: 2026-12-31
+# Andy Security Intelligence Briefing: 2027-01-01
 
-> Generated at 2026-12-31 09:46 UTC. Public advisory research only. No target testing was performed.
+> Generated at 2027-01-01 10:04 UTC. Public advisory research only. No target testing was performed.
 
 ## Executive summary
 
-- Public advisories collected: **1982**
-- CISA Known Exploited Vulnerabilities: **1882**
+- Public advisories collected: **1983**
+- CISA Known Exploited Vulnerabilities: **1883**
 - Feed errors: **0**
 
 ## Specialist agent findings
@@ -201,6 +201,10 @@
 
 ### API Security Agent
 
+- **[CVE-2026-160777](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-31
+  - Products: Halo Service Solutions, HaloPSA
+  - Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.
 - **[CVE-2026-160616](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
   - Products: PaperCut, PaperCut NG/MF
@@ -257,10 +261,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-23
   - Products: N-able, MailAssure
   - N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.
-- **[CVE-2024-10441](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-11-18
-  - Products: Synology, DiskStation Manager (DSM)
-  - Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.
 
 ### Cloud and Infrastructure Agent
 
@@ -327,6 +327,10 @@
 
 ### General Vulnerability Agent
 
+- **[CVE-2026-160777](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability
+  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-31
+  - Products: Halo Service Solutions, HaloPSA
+  - Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.
 - **[CVE-2026-107105](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-30
   - Products: Trellix, Trellix HX Console
@@ -383,10 +387,6 @@
   - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
   - Products: Six Apart, Movable Type
   - Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.
-- **[CVE-2026-155261](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)**: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability
-  - Source: CISA KEV | Severity/status: known-exploited | Published: 2026-12-28
-  - Products: Rocket Software, Rocket Terminal Emulator
-  - Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.
 
 ## Feed and execution notes
 
